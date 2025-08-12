@@ -1,0 +1,29 @@
+{
+  "vagas": [
+    {
+      "id": 0,
+      "nome": "desenvolvedor",
+      "foto": "",
+      "descricao": "wefwf",
+      "salario": 1233
+    }
+  ],
+  "curriculos": [
+    {
+      "id": "1",
+      "nome": "Daniel Silva",
+      "idade": 37,
+      "telefone": "(19) 99342-6057",
+      "email": "daniel.silva@email.com",
+      "descricao": "Experiência em desenvolvimento web e mobile."
+    },
+    {
+      "id": "2",
+      "nome": "Carlos Oliveira",
+      "idade": 45,
+      "telefone": "(19) 99123-4567",
+      "email": "carlos.oliveira@email.com",
+      "descricao": "Especialista em backend e bancos de dados."
+    }
+  ]
+}
